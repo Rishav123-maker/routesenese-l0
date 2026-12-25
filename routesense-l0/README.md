@@ -30,7 +30,6 @@ routesense-l0/
 │   ├── trip_walkthrough.md           # End-to-end trace of trip RS-20261216
 │   ├── TECHNICAL_REPORT.md           # Full submission-ready technical report
 │   ├── ASHAS_DECISION_GUIDE.md       # Task 7 advice, video script & reproduction guide
-│   └── INTERVIEW_CHEATSHEET.md       # 2-minute camera-facing talking points
 ├── notebooks/                        # Optional exploratory notebooks
 └── README.md
 ```
