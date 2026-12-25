@@ -1,0 +1,5 @@
+estimate_id,trip_id,estimate_seq,estimate_stage,estimated_at,estimated_eta_min,eta_unit,is_baseline_pickup_eta,trigger_new_info
+EST-0001,RS-20261216,1,pickup,2026-12-08T08:07:00,41.8,minutes,True,Initial pickup-time estimate (11.26 km; scooter; fog; Bengaluru)
+EST-0002,RS-20261216,2,in_transit,2026-12-08T08:32:00,51.0,minutes,False,In-transit GPS ping at +25 min: heavy fog slowdown near Koramangala 4th Block
+EST-0003,RS-20261211,1,pickup,2026-12-07T17:25:00,25.1,minutes,True,Initial pickup-time estimate (5.30 km; scooter; light_rain; Mumbai)
+EST-0004,RS-20261211,2,in_transit,2026-12-07T17:37:00,21.0,minutes,False,In-transit GPS ping at +12 min: rider cleared Linking Road congestion faster than expected
